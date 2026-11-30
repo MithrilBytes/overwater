@@ -2,28 +2,28 @@
 class Overwater < Formula
   desc "Flag LLM call sites that use more model than the task needs"
   homepage "https://github.com/MithrilBytes/overwater"
-  version "2.9.17"
+  version "2.9.18"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/MithrilBytes/overwater/releases/download/v2.9.17/overwater_darwin_arm64"
-      sha256 "85e2b0b07a13ce6a1e447cf6aa7a1ab2bce1420311c0837ad6fcd4f247b1905f"
+      url "https://github.com/MithrilBytes/overwater/releases/download/v2.9.18/overwater_darwin_arm64"
+      sha256 "ddd7ab8d2c4a7eb0f80fe657fd1856586c73d534643a0e8c1572789bb8d17ce9"
     end
     on_intel do
-      url "https://github.com/MithrilBytes/overwater/releases/download/v2.9.17/overwater_darwin_amd64"
-      sha256 "1fec6a30cf39c476e1c4970c62204201b25d18f512502e5007443761deea4576"
+      url "https://github.com/MithrilBytes/overwater/releases/download/v2.9.18/overwater_darwin_amd64"
+      sha256 "361e352191ff66a1a9e7c573bdc47612d89c75a1a588bd2f5e4d071dd97388df"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/MithrilBytes/overwater/releases/download/v2.9.17/overwater_linux_arm64"
-      sha256 "f7fb1013be87867f13d14653509a03f6a82363fa668bf2c6a34481a3da943fae"
+      url "https://github.com/MithrilBytes/overwater/releases/download/v2.9.18/overwater_linux_arm64"
+      sha256 "3cf5ad0e5610cf8d6806b43a6bc9d3f0647954e45cddd0666c42496f3af454e3"
     end
     on_intel do
-      url "https://github.com/MithrilBytes/overwater/releases/download/v2.9.17/overwater_linux_amd64"
-      sha256 "8ee3584753240f9b7a148470bab8af3373a5a6b0ee3ed8ca0f7dfff9dc9aaa74"
+      url "https://github.com/MithrilBytes/overwater/releases/download/v2.9.18/overwater_linux_amd64"
+      sha256 "3d4972171c9eeca72d9527e51c7538cab60bec3c7d1f954f36d0bf2c3c1dc296"
     end
   end
 
@@ -32,6 +32,6 @@ class Overwater < Formula
   end
 
   test do
-    assert_match "overwater v2.9.17", shell_output("#{bin}/overwater version")
+    assert_match "overwater v2.9.18", shell_output("#{bin}/overwater version")
   end
 end
