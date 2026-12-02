@@ -593,6 +593,7 @@ embed-v4:0
 embed-v5.0-fast
 embed-v5.0-pro
 ember-1
+ergo-1.0
 ernie-4.5-21B-a3b
 ernie-4.5-21B-a3b-thinking
 ernie-4.5-300b-a47b-paddle
@@ -731,6 +732,7 @@ glm-5-2:variant2
 glm-5-3
 glm-5-3-flash
 glm-5-code
+glm-5-latest
 glm-5-maas
 glm-5-turbo
 glm-5.1
@@ -869,6 +871,8 @@ gpt-audio-mini-2025-10-06
 gpt-audio-mini-2025-12-15
 gpt-chat-latest
 gpt-daybreak-blue-5.6-sol
+gpt-daybreak-blue-6-luna
+gpt-daybreak-blue-6-sol
 gpt-daybreak-blue-latest
 gpt-daybreak-red-latest
 gpt-oss-120b
@@ -1018,12 +1022,15 @@ jamba-large-1.6
 jamba-large-1.7
 jamba-mini-1.6
 jamba-mini-1.7
+jina-clip-v2
+jina-embeddings-v3
 jina-embeddings-v5-omni-nano
 jina-embeddings-v5-omni-small
 jina-embeddings-v5-text-nano
 jina-embeddings-v5-text-small
 jina-reranker-m0
 jina-reranker-v2-base-multilingual
+jina-reranker-v3
 jina-reranker-v3.5
 jp.amazon.nova-2-lite-v1:0
 jp.anthropic.claude-haiku-4-5-20251001-v1:0
