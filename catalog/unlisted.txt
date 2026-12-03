@@ -56,6 +56,7 @@ GLM-5.1-NVFP4-MTP
 GLM-5.2-FP8
 GLM-5.2-Fast
 GLM-5.3-Fast
+GLM-5.4
 Gemma-3-4b-it-GGUF
 Gemma-4-31B-IT-NVFP4
 GigaChat-2
@@ -194,6 +195,7 @@ Seed-1.8
 Seed-2.0-code
 Seed-2.0-mini
 Seed-2.0-pro
+Step-5
 Ternary-Bonsai-27B
 Tev1-4B-experimental
 UAE-Large-V1
@@ -536,6 +538,7 @@ deepseek-v4-pro:variant2
 deepseek-v4-pro:variant3
 deepseek-v4.1-flash
 deepseek-v4.1-flash-1017
+deepseek-v4.1-flash-1017-maas
 deepseek-v4.1-flash-260910
 deepseek-v4.1-flash-abliterated
 deepseek-v4.1-flash-f2
@@ -1719,6 +1722,7 @@ system.ai.gemini-4-hydrogen
 system.ai.gemini-4-neon
 system.ai.gpt-6-2-astra
 system.ai.gpt-6-2-sol
+system.ai.kimi-k3
 text-embedding-004
 text-embedding-005
 text-embedding-ada-002-v2
@@ -1833,6 +1837,7 @@ zai-glm-5
 zai-glm-5-2
 zai-glm-5-3
 zai-glm-5-3-flash
+zai-glm-5-4
 zai-glm-latest
 zai.glm-4.7
 zai.glm-4.7-flash
