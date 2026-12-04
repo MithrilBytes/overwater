@@ -746,8 +746,10 @@ glm-5.3
 glm-5.3-abliterated
 glm-5.3-flash
 glm-5.3-flash-abliterated
+glm-5.3-flash-instant
 glm-5.3-flashx
 glm-5.3-fp4
+glm-5.3-instant
 glm-5p1
 glm-5p1-fast
 glm-5p2
@@ -1637,6 +1639,7 @@ qwen3.7-max
 qwen3.7-plus
 qwen3.8-2.4t-a95b
 qwen3.8-27b
+qwen3.8-27b-instant
 qwen3.8-flash
 qwen3.8-max
 qwen3.8-omni-flash
