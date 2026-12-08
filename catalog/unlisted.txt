@@ -1719,6 +1719,7 @@ summarize
 swe-1.6
 swe-1.7
 swe-1.7-lightning
+system.ai.amazon-ergo-1-0
 system.ai.claude-fable-5-2
 system.ai.gemini-4-carbon
 system.ai.gemini-4-hydrogen
