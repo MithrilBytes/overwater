@@ -437,6 +437,7 @@ databricks-gemma-3-12b
 databricks-glm-5-2
 databricks-glm-5-3
 databricks-glm-5-3-flash
+databricks-glm-5-4
 databricks-gpt-5
 databricks-gpt-5-1
 databricks-gpt-5-2
@@ -528,10 +529,12 @@ deepseek-v3p2
 deepseek-v4-1-flash-1017
 deepseek-v4-flash
 deepseek-v4-flash-0731:variant1
+deepseek-v4-flash-202605
 deepseek-v4-flash-thinking
 deepseek-v4-flash-vision-exp
 deepseek-v4-pro
 deepseek-v4-pro-0813
+deepseek-v4-pro-202606
 deepseek-v4-pro-fast
 deepseek-v4-pro:variant1
 deepseek-v4-pro:variant2
@@ -761,6 +764,7 @@ glm-5p3-flash
 glm-5p3-flash-flex
 glm-5p3-flash-us
 glm-5p3-flex
+glm-5p3-flex-spot
 glm-5p3-spot
 glm-5p3-us
 glm-5v-turbo
@@ -1268,6 +1272,7 @@ minimax-m3
 minimax-m3-1-flash
 minimax-m3:priority
 minimax-m3p1-flash
+minimax-m4
 minimax.minimax-m2
 minimax.minimax-m2.1
 minimax.minimax-m2.5
@@ -1379,6 +1384,7 @@ mt0-xxl-13b
 multimodalembedding
 multimodalembedding@001
 muse-ember-1.0
+muse-ember-1.1
 muse-spark-1-1
 muse-spark-1-2
 muse-spark-1-3
@@ -1629,6 +1635,8 @@ qwen3-vl-8b-instruct
 qwen3.5-122b-a10b
 qwen3.5-122b-a10b-thinking
 qwen3.5-397b-a17b
+qwen3.5-flash
+qwen3.5-flash-2026-02-23
 qwen3.6-27b
 qwen3.6-27b-thinking
 qwen3.6-35b-a3b
@@ -1636,6 +1644,8 @@ qwen3.6-35b-a3b-thinking
 qwen3.6-max-preview
 qwen3.7-flash
 qwen3.7-max
+qwen3.7-max-2026-05-20
+qwen3.7-max-2026-06-08
 qwen3.7-plus
 qwen3.8-2.4t-a95b
 qwen3.8-27b
@@ -1847,4 +1857,5 @@ zai.glm-4.7
 zai.glm-4.7-flash
 zai.glm-5
 zai.glm-5.3
+zai.glm-5.4
 zephyr-7b-beta
