@@ -20,6 +20,7 @@ DeepSeek-V3.1-Terminus
 DeepSeek-V3.2-Exp
 DeepSeek-V4-Flash-0731
 DeepSeek-V4.1-Flash-1017-Fast
+DeepSeek-V4.1-Flash-1017-spot
 DeepSeek-V4.1-Flash-Fast
 Embeddings
 Embeddings-2
@@ -879,6 +880,7 @@ gpt-6.2-astra-healthcare
 gpt-6.2-astra-law
 gpt-6.2-sol
 gpt-6.2-sol-healthcare
+gpt-6.3-astra
 gpt-audio
 gpt-audio-1.5
 gpt-audio-1.5-2026-02-23
