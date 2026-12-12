@@ -196,7 +196,6 @@ Seed-1.8
 Seed-2.0-code
 Seed-2.0-mini
 Seed-2.0-pro
-Step-5
 Ternary-Bonsai-27B
 Tev1-4B-experimental
 UAE-Large-V1
@@ -233,7 +232,6 @@ autoglm-phone-9b-multilingual
 babbage-002
 baichuan-m2-32b
 beam
-beam-free
 bge-base-en-v1.5
 bge-en-icl
 bge-m3
@@ -1239,7 +1237,7 @@ llava-7b
 llava-v1.6-mistral-7b-hf
 llava-yi-34b
 longcat-2.0
-longcat-2.5-preview-free
+longcat-2.5
 lyria-3-clip-preview
 lyria-3-pro-preview
 lyria-3.5
@@ -1671,6 +1669,7 @@ qwen3.8-27b-instant
 qwen3.8-flash
 qwen3.8-max
 qwen3.8-omni-flash
+qwen38-27b
 qwen3p7-plus
 qwen3p8-max
 qwen4-max
@@ -1741,9 +1740,11 @@ step-3-5-flash
 step-3-5-flash-2603
 step-3-7-flash
 step-3.7-flash
+step-5
 step-5-preview
 stepaudio-2-5-chat
 stepaudio-3-chat
+subq-savant-1.4-free
 summarize
 swe-1.6
 swe-1.7
