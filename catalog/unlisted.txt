@@ -21,6 +21,7 @@ DeepSeek-V3.2-Exp
 DeepSeek-V4-Flash-0731
 DeepSeek-V4.1-Flash-1017-Fast
 DeepSeek-V4.1-Flash-1017-spot
+DeepSeek-V4.1-Flash-1214
 DeepSeek-V4.1-Flash-Fast
 Embeddings
 Embeddings-2
@@ -41,6 +42,7 @@ FW-Kimi-K2.5
 FW-Kimi-K2.6
 FW-Kimi-K2.7-Code
 FW-Kimi-K3
+FW-Kimi-K3.1-Pro
 FW-MiniMax-M2.5
 FW-MiniMax-M3
 FW-Nemotron-3-Ultra-NVFP4
@@ -412,6 +414,8 @@ databricks-claude-sonnet-5
 databricks-claude-sonnet-5-5
 databricks-deepseek-v4-1-flash
 databricks-deepseek-v4-1-flash-1017
+databricks-deepseek-v4-1-flash-1017-fast
+databricks-deepseek-v4-1-flash-1214
 databricks-deepseek-v4-flash-0731
 databricks-deepseek-v4-pro-0813
 databricks-gemini-2-5-flash
@@ -526,6 +530,7 @@ deepseek-v3p1
 deepseek-v3p1-terminus
 deepseek-v3p2
 deepseek-v4-1-flash-1017
+deepseek-v4-1-flash-1214
 deepseek-v4-flash
 deepseek-v4-flash-0731:variant1
 deepseek-v4-flash-202605
@@ -554,6 +559,11 @@ deepseek-v4p1-flash-1017-spot
 deepseek-v4p1-flash-1017-ultrafast
 deepseek-v4p1-flash-1017-us
 deepseek-v4p1-flash-1017-us-spot
+deepseek-v4p1-flash-1214
+deepseek-v4p1-flash-1214-spot
+deepseek-v4p1-flash-1214-ultrafast
+deepseek-v4p1-flash-1214-us
+deepseek-v4p1-flash-1214-us-spot
 deepseek-v4p1-flash-spot
 deepseek-v4p1-flash-us
 deepseek-v4p1-flash-us-spot
@@ -740,6 +750,7 @@ glm-5-2:variant1
 glm-5-2:variant2
 glm-5-3
 glm-5-3-flash
+glm-5-4
 glm-5-code
 glm-5-latest
 glm-5-maas
@@ -866,6 +877,7 @@ gpt-6-astra-law
 gpt-6-cyber
 gpt-6-luna
 gpt-6-luna-2026-09-22
+gpt-6-luna-healthcare
 gpt-6-rosalind
 gpt-6-sol
 gpt-6-sol-2026-09-22
@@ -873,12 +885,14 @@ gpt-6.1-sol
 gpt-6.1-sol-2026-09-29
 gpt-6.1-sol-healthcare
 gpt-6.1-terra
+gpt-6.1-terra-healthcare
 gpt-6.2-astra
 gpt-6.2-astra-healthcare
 gpt-6.2-astra-law
 gpt-6.2-sol
 gpt-6.2-sol-healthcare
 gpt-6.3-astra
+gpt-6.3-astra-healthcare
 gpt-audio
 gpt-audio-1.5
 gpt-audio-1.5-2026-02-23
@@ -1006,6 +1020,7 @@ hy4
 hy4-flash
 hy4-flash-spot
 hy4-preview
+in.anthropic.claude-haiku-5-5
 in.anthropic.claude-opus-5
 in.anthropic.claude-sonnet-5
 in.moonshotai.kimi-k3
@@ -1243,6 +1258,7 @@ lyria-3-pro-preview
 lyria-3.5
 lyria-3.5-clip-preview
 lyria-3.5-pro-preview
+lyria-4
 lyria-realtime-exp
 macaron-v1-tall
 macaron-v1-venti
@@ -1274,8 +1290,6 @@ mimo-v2-pro
 minimax-latest
 minimax-m1-80k
 minimax-m2
-minimax-m2-7
-minimax-m2-7-highspeed
 minimax-m2-maas
 minimax-m2.5-highspeed
 minimax-m2.7
@@ -1286,6 +1300,7 @@ minimax-m3-1-flash
 minimax-m3:priority
 minimax-m3p1-flash
 minimax-m4
+minimax-m4-highspeed
 minimax.minimax-m2
 minimax.minimax-m2.1
 minimax.minimax-m2.5
@@ -1396,6 +1411,7 @@ mt0-xxl
 mt0-xxl-13b
 multimodalembedding
 multimodalembedding@001
+muse-ember-1-1
 muse-ember-1.0
 muse-ember-1.1
 muse-spark-1-1
@@ -1517,6 +1533,7 @@ qwen-3.7-max
 qwen-3.7-plus
 qwen-3.8-27b
 qwen-3.8-max
+qwen-audio-3-1-understanding
 qwen-coder
 qwen-max-latest
 qwen-mt-plus
@@ -1672,6 +1689,7 @@ qwen3.8-omni-flash
 qwen38-27b
 qwen3p7-plus
 qwen3p8-max
+qwen4-35b-a3b
 qwen4-max
 qwen4-max-spot
 qwq-32b
@@ -1756,6 +1774,7 @@ system.ai.gemini-4-hydrogen
 system.ai.gemini-4-neon
 system.ai.gpt-6-2-astra
 system.ai.gpt-6-2-sol
+system.ai.gpt-6-3-astra
 system.ai.kimi-k3
 text-embedding-004
 text-embedding-005
