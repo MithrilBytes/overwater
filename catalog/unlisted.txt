@@ -22,6 +22,8 @@ DeepSeek-V4-Flash-0731
 DeepSeek-V4.1-Flash-1017-Fast
 DeepSeek-V4.1-Flash-1017-spot
 DeepSeek-V4.1-Flash-1214
+DeepSeek-V4.1-Flash-1214-Fast
+DeepSeek-V4.1-Flash-1214-spot
 DeepSeek-V4.1-Flash-Fast
 Embeddings
 Embeddings-2
