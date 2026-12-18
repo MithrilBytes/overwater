@@ -146,6 +146,8 @@ NVIDIA-Nemotron-Nano-9B-v2
 Nemotron-120B-A12B
 Nemotron-3-Nano-30B-A3B
 Nemotron-3-Nano-Omni
+Nemotron-3-Nano-Omni-Reasoning-30B-A3B
+Nemotron-3.5-Lightning-30B-A3B
 Nemotron-3_5-Lightning
 Nemotron-Content-Safety-3.5
 Olmo-3-32B-Think
@@ -562,6 +564,7 @@ deepseek-v4p1-flash-1017-ultrafast
 deepseek-v4p1-flash-1017-us
 deepseek-v4p1-flash-1017-us-spot
 deepseek-v4p1-flash-1214
+deepseek-v4p1-flash-1214-flex
 deepseek-v4p1-flash-1214-spot
 deepseek-v4p1-flash-1214-ultrafast
 deepseek-v4p1-flash-1214-us
@@ -1323,6 +1326,10 @@ ministral-3b-latest
 ministral-8b
 ministral-8b-2512
 mistral
+mistral-5-0-flash
+mistral-5-0-nano
+mistral-5-flash
+mistral-5-nano
 mistral-7B-Instruct-v0.2
 mistral-7b
 mistral-7b-instruct
@@ -1434,7 +1441,6 @@ nemotron-3-ultra-550b
 nemotron-3-ultra-550b-a55b
 nemotron-3-ultra-nvfp4
 nemotron-3-ultra-nvfp4-spot
-nemotron-3.5-lightning-30b-a3b
 nemotron-3.5-super-120b-a12b
 nemotron-3.5-super-vl
 nemotron-lightning-3p5-30b-a3b
