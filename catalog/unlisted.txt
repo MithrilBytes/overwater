@@ -420,6 +420,7 @@ databricks-deepseek-v4-1-flash
 databricks-deepseek-v4-1-flash-1017
 databricks-deepseek-v4-1-flash-1017-fast
 databricks-deepseek-v4-1-flash-1214
+databricks-deepseek-v4-1-flash-1214-fast
 databricks-deepseek-v4-flash-0731
 databricks-deepseek-v4-pro-0813
 databricks-gemini-2-5-flash
@@ -565,6 +566,7 @@ deepseek-v4p1-flash-1017-us
 deepseek-v4p1-flash-1017-us-spot
 deepseek-v4p1-flash-1214
 deepseek-v4p1-flash-1214-flex
+deepseek-v4p1-flash-1214-flex-spot
 deepseek-v4p1-flash-1214-spot
 deepseek-v4p1-flash-1214-ultrafast
 deepseek-v4p1-flash-1214-us
@@ -685,6 +687,7 @@ gemini-4-argon
 gemini-4-argon-cyber-permissive
 gemini-4-carbon
 gemini-4-carbon-cyber-permissive
+gemini-4-helium-eap
 gemini-4-hydrogen
 gemini-4-neon
 gemini-4-neon-cyber-permissive
@@ -697,6 +700,7 @@ gemini-flash-latest
 gemini-flash-lite-latest
 gemini-gemma-2-27b-it
 gemini-gemma-2-9b-it
+gemini-helium
 gemini-omni-1.1-flash
 gemini-omni-1.1-flash-preview
 gemini-omni-1.2-flash
