@@ -787,6 +787,7 @@ glm-5p3-flash
 glm-5p3-flash-flex
 glm-5p3-flash-flex-spot
 glm-5p3-flash-spot
+glm-5p3-flash-ultrafast
 glm-5p3-flash-us
 glm-5p3-flash-us-spot
 glm-5p3-flex
