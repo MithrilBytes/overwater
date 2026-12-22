@@ -317,7 +317,10 @@ claude-opus-4.8-fast
 claude-opus-5-5
 claude-opus-5-5-fast
 claude-opus-5-5@default
+claude-opus-5-6
+claude-opus-5-6@default
 claude-opus-5.5
+claude-opus-5.6
 claude-opus-5@default
 claude-sonnet-4
 claude-sonnet-4-20250514-v1:0
@@ -327,7 +330,10 @@ claude-sonnet-4.5
 claude-sonnet-4.6
 claude-sonnet-5-5
 claude-sonnet-5-5@default
+claude-sonnet-5-6
+claude-sonnet-5-6@default
 claude-sonnet-5.5
+claude-sonnet-5.6
 claude-sonnet-5@default
 claude-v1
 claude-v2:1
@@ -687,7 +693,6 @@ gemini-4-argon
 gemini-4-argon-cyber-permissive
 gemini-4-carbon
 gemini-4-carbon-cyber-permissive
-gemini-4-helium-eap
 gemini-4-hydrogen
 gemini-4-neon
 gemini-4-neon-cyber-permissive
@@ -899,10 +904,12 @@ gpt-6.1-terra-healthcare
 gpt-6.2-astra
 gpt-6.2-astra-healthcare
 gpt-6.2-astra-law
+gpt-6.2-cyber
 gpt-6.2-sol
 gpt-6.2-sol-healthcare
 gpt-6.3-astra
 gpt-6.3-astra-healthcare
+gpt-6.3-astra-law
 gpt-audio
 gpt-audio-1.5
 gpt-audio-1.5-2026-02-23
@@ -1033,6 +1040,7 @@ hy4-preview
 in.anthropic.claude-haiku-5-5
 in.anthropic.claude-opus-5
 in.anthropic.claude-sonnet-5
+in.anthropic.claude-sonnet-5-6
 in.moonshotai.kimi-k3
 in.moonshotai.kimi-k3.1
 in.openai.gpt-5.6-luna
@@ -1309,6 +1317,7 @@ minimax-m3
 minimax-m3-1-flash
 minimax-m3:priority
 minimax-m3p1-flash
+minimax-m3p1-flash-spot
 minimax-m4
 minimax-m4-highspeed
 minimax.minimax-m2
@@ -1782,9 +1791,12 @@ swe-1.7
 swe-1.7-lightning
 system.ai.amazon-ergo-1-0
 system.ai.claude-fable-5-2
+system.ai.claude-opus-5-6
+system.ai.claude-sonnet-5-6
 system.ai.gemini-4-carbon
 system.ai.gemini-4-hydrogen
 system.ai.gemini-4-neon
+system.ai.gemini-helium
 system.ai.gpt-6-2-astra
 system.ai.gpt-6-2-sol
 system.ai.gpt-6-3-astra
@@ -1818,6 +1830,7 @@ tongyi-embedding-vision-flash
 tongyi-embedding-vision-plus
 toppy-m-7b
 trinity-mini
+ultramarine-1-flash
 ultramarine-1-flash-us
 us-gov.anthropic.claude-fable-5-1
 us-gov.anthropic.claude-fable-5-2
@@ -1826,9 +1839,11 @@ us-gov.anthropic.claude-mythos-5-2
 us-gov.anthropic.claude-opus-4-8
 us-gov.anthropic.claude-opus-5
 us-gov.anthropic.claude-opus-5-5
+us-gov.anthropic.claude-opus-5-6
 us-gov.anthropic.claude-sonnet-4-5-20250929-v1:0
 us-gov.anthropic.claude-sonnet-5
 us-gov.anthropic.claude-sonnet-5-5
+us-gov.anthropic.claude-sonnet-5-6
 us-gov.nvidia.nemotron-nano-12b-v2
 us-gov.nvidia.nemotron-nano-3-30b
 us-gov.nvidia.nemotron-nano-9b-v2
