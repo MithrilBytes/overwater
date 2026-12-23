@@ -86,6 +86,7 @@ Ling-3.0-flash
 Llama-2-13b-chat-hf
 Llama-2-70b-chat-hf
 Llama-2-7b-chat-hf
+Llama-3.1-8B-Instruct
 Llama-3.1-Nemotron-70B-Instruct
 Llama-3.1-Nemotron-Ultra-253B-v1
 Llama-3.3-70B-Instruct
@@ -197,6 +198,7 @@ Qwen3.6-27B-FP8
 Qwen3.6-Plus
 Qwen3.6-Plus-2026-04-02
 Qwen3.8-Max-0902
+Qwen4-35B-A3B
 Ripple-65B-Preview
 Seed-1.8
 Seed-2.0-code
@@ -1165,7 +1167,6 @@ llama-3.1-70b
 llama-3.1-70b-instruct
 llama-3.1-70b-instruct-maas
 llama-3.1-8b
-llama-3.1-8b-instruct
 llama-3.1-8b-instruct-fast
 llama-3.1-8b-instruct-fp8
 llama-3.1-8b-instruct-maas
@@ -1711,7 +1712,6 @@ qwen3.8-omni-flash
 qwen38-27b
 qwen3p7-plus
 qwen3p8-max
-qwen4-35b-a3b
 qwen4-max
 qwen4-max-spot
 qwq-32b
