@@ -211,6 +211,7 @@ WizardLM-2-8x22B
 abliterated-model
 abliterated-model-large
 abliterated-model-large-flash
+abliterated-model-large-flash-v2
 abliterated-model-large-v2
 ada
 agnes-2.5-flash
@@ -223,6 +224,7 @@ anthropic-claude-3.7-sonnet
 apertus-70b-instruct
 apertus-8b-instruct
 aplomb-1
+arlen-1
 au.anthropic.claude-fable-5
 au.anthropic.claude-haiku-4-5-20251001-v1:0
 au.anthropic.claude-haiku-5-5
@@ -553,6 +555,7 @@ deepseek-v4-pro
 deepseek-v4-pro-0813
 deepseek-v4-pro-202606
 deepseek-v4-pro-fast
+deepseek-v4-pro:cloud
 deepseek-v4-pro:variant1
 deepseek-v4-pro:variant2
 deepseek-v4-pro:variant3
@@ -564,6 +567,7 @@ deepseek-v4.1-flash-abliterated
 deepseek-v4.1-flash-f2
 deepseek-v4.1-flash-fast-fp4
 deepseek-v4.1-flash-maas
+deepseek-v4.1-flash:cloud
 deepseek-v4p1-flash
 deepseek-v4p1-flash-1017
 deepseek-v4p1-flash-1017-flex
@@ -637,6 +641,7 @@ ernie-4.5-vl-424b-a47b
 ernie-4p5-21b-a3b-pt
 ernie-4p5-300b-a47b-pt
 ernie-5.1
+ernie-5.5-flash-preview
 extract
 fare-20b
 firefunction-v1
@@ -708,6 +713,7 @@ gemini-flash-lite-latest
 gemini-gemma-2-27b-it
 gemini-gemma-2-9b-it
 gemini-helium
+gemini-helium-cyber-permissive
 gemini-omni-1.1-flash
 gemini-omni-1.1-flash-preview
 gemini-omni-1.2-flash
@@ -780,9 +786,11 @@ glm-5.3-abliterated
 glm-5.3-flash
 glm-5.3-flash-abliterated
 glm-5.3-flash-instant
+glm-5.3-flash:cloud
 glm-5.3-flashx
 glm-5.3-fp4
 glm-5.3-instant
+glm-5.4:cloud
 glm-5p1
 glm-5p1-fast
 glm-5p2
@@ -1128,6 +1136,7 @@ kimi-k3-us
 kimi-k3-us-spot
 kimi-k3.1-pro
 kimi-k3.1-pro-highspeed
+kimi-k3.1-pro:cloud
 kimi-k3p1-pro
 kimi-k3p1-pro-spot
 kimi-k3p1-pro-ultrafast
@@ -1500,6 +1509,13 @@ o3-pro
 o3-pro-2025-06-10
 o4-mini-deep-research
 o4-mini-deep-research-2025-06-26
+oathbreaker-deepseek-v4.1-flash
+oathbreaker-deepseek-v4.1-flash-1214
+oathbreaker-deepseek-v4.1-flash-fast
+oathbreaker-glm-5.3
+oathbreaker-glm-5.3-flash
+oathbreaker-kimi-k3.1-pro
+oathbreaker-qwen4-35b-a3b
 olmOCR-7B-0725-FP8
 open-mistral-nemo
 openai-gpt-4.1
