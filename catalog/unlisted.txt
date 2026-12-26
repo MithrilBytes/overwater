@@ -1060,6 +1060,7 @@ hy4-flash
 hy4-flash-free
 hy4-flash-spot
 hy4-preview
+hy4p1-flash
 iceman-contributor-free
 iceman-free
 in.anthropic.claude-haiku-4-5-20251001-v1:0
