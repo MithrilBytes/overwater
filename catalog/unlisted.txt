@@ -821,6 +821,7 @@ glm-5p3-spot
 glm-5p3-us
 glm-5p3-us-spot
 glm-5p4
+glm-5p4-spot
 glm-5v-turbo
 glm-fast-latest
 glm-flash-latest
@@ -1061,6 +1062,7 @@ hy4-flash-free
 hy4-flash-spot
 hy4-preview
 hy4p1-flash
+hydra-1-flash
 iceman-contributor-free
 iceman-free
 in.anthropic.claude-haiku-4-5-20251001-v1:0
