@@ -650,6 +650,7 @@ ernie-5-5-flash-preview
 ernie-5.1
 ernie-5.5-flash-preview
 ernie-light-dt-1-0
+evon-v3.5
 extract
 fare-20b
 firefunction-v1
@@ -1481,6 +1482,7 @@ muse-spark-1.3
 muse-spark-1.3-contributor
 muse-spark-open
 muse-spark-open-spot
+muse-spark-open-ultrafast
 muse-wonder
 muse-wonder-1.0
 nemotron-3-120b-a12b
@@ -1541,6 +1543,7 @@ oathbreaker-deepseek-v4.1-flash-fast
 oathbreaker-glm-5.3
 oathbreaker-glm-5.3-flash
 oathbreaker-glm-5.4
+oathbreaker-hy4.1-flash
 oathbreaker-kimi-k3.1-pro
 oathbreaker-qwen4-35b-a3b
 olmOCR-7B-0725-FP8
