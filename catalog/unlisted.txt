@@ -1160,10 +1160,15 @@ kimi-k3.1-pro-highspeed
 kimi-k3.1-pro:cloud
 kimi-k3.2-flash
 kimi-k3p1-pro
+kimi-k3p1-pro-flex
 kimi-k3p1-pro-spot
 kimi-k3p1-pro-ultrafast
 kimi-k3p1-pro-us
 kimi-k3p1-pro-us-spot
+kimi-k3p2-flash
+kimi-k3p2-flash-flex
+kimi-k3p2-flash-spot
+kimi-k3p2-flash-us
 kimi-latest
 l3-70b-euryale-v2.1
 l3-8b-lunaris
@@ -1495,6 +1500,7 @@ nemotron-3.5-lightning-free
 nemotron-3.5-super-120b-a12b
 nemotron-3.5-super-vl
 nemotron-3.5-super-vl-free
+nemotron-3p5-super-vl
 nemotron-lightning-3p5-30b-a3b
 nemotron-lightning-3p5-30b-a3b-spot
 nemotron-nano-v2-12b-vl
@@ -1545,6 +1551,7 @@ oathbreaker-glm-5.3-flash
 oathbreaker-glm-5.4
 oathbreaker-hy4.1-flash
 oathbreaker-kimi-k3.1-pro
+oathbreaker-muse-glimmer-1.5
 oathbreaker-qwen4-35b-a3b
 olmOCR-7B-0725-FP8
 open-mistral-nemo
@@ -1880,6 +1887,7 @@ toppy-m-7b
 trinity-mini
 ultramarine-1-flash
 ultramarine-1-flash-us
+ultramarine-1p5-flash
 unlimited-ocr-2
 unlimited-svg
 us-gov.anthropic.claude-fable-5-1
